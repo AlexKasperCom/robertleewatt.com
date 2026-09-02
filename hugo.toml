@@ -1,0 +1,51 @@
+# Local baseURL. The GitHub Actions workflow overrides this at build time
+# with the real Pages URL, so you don't need to edit it for deployment.
+baseURL = "http://localhost:1313/"
+languageCode = "en-us"
+title = "Robert Lee Watt"
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term"]
+
+[params]
+  description = "Robert Lee Watt — musician and author. The first African American French horn player hired by a major symphony orchestra in the United States."
+  tagline = "MUSICIAN · AUTHOR"
+  copyrightName = "Robert Lee Watt"
+  facebook = "https://www.facebook.com/bob.watt.908"
+  twitter = "https://twitter.com/Ilcornonero"
+  # Paste your Formspree form ID here (from https://formspree.io) to make the
+  # contact form live. Until then the form shows a friendly notice.
+  formspreeId = ""
+
+[menus]
+  [[menus.main]]
+    name = "Home"
+    pageRef = "/"
+    weight = 10
+  [[menus.main]]
+    name = "Tips & Tricks"
+    pageRef = "/tips-and-tricks"
+    weight = 20
+  [[menus.main]]
+    name = "Watt Lifter"
+    pageRef = "/watt-lifter"
+    weight = 30
+  [[menus.main]]
+    name = "Bio"
+    pageRef = "/bio"
+    weight = 40
+  [[menus.main]]
+    name = "News & Events"
+    pageRef = "/news-and-events"
+    weight = 50
+  [[menus.main]]
+    name = "Contact"
+    pageRef = "/contact"
+    weight = 60
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[build]
+  [[build.cachebusters]]
+    source = "assets/.*\\.css"
+    target = "css"

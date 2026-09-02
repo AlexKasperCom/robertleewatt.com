@@ -1,0 +1,10 @@
+<footer class="site-footer">
+  <div class="container">
+    <p class="follow">Follow me</p>
+    <ul class="social">
+      {{ with site.Params.facebook }}<li><a href="{{ . }}" rel="me noopener" target="_blank">Facebook</a></li>{{ end }}
+      {{ with site.Params.twitter }}<li><a href="{{ . }}" rel="me noopener" target="_blank">Twitter</a></li>{{ end }}
+    </ul>
+    <p class="copyright">&copy; {{ now.Year }} by {{ site.Params.copyrightName }}.</p>
+  </div>
+</footer>

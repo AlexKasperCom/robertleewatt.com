@@ -1,0 +1,35 @@
+{{ define "main" }}
+<article class="page contact">
+  <h1>{{ .Title }}</h1>
+  {{ .Content }}
+
+  {{ with site.Params.formspreeId }}
+  <form class="contact-form" action="https://formspree.io/f/{{ . }}" method="POST">
+    <label>
+      Name
+      <input type="text" name="name" required>
+    </label>
+    <label>
+      Email
+      <input type="email" name="email" required>
+    </label>
+    <label>
+      Subject
+      <input type="text" name="subject">
+    </label>
+    <label>
+      Message
+      <textarea name="message" rows="6" required></textarea>
+    </label>
+    <button type="submit">Send</button>
+  </form>
+  {{ else }}
+  <p class="notice">
+    The contact form isn't set up yet. Add a Formspree form ID to
+    <code>hugo.toml</code> (<code>params.formspreeId</code>) to enable it, or
+    reach out on <a href="{{ site.Params.facebook }}">Facebook</a> or
+    <a href="{{ site.Params.twitter }}">Twitter</a>.
+  </p>
+  {{ end }}
+</article>
+{{ end }}
