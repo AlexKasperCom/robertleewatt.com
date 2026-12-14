@@ -141,6 +141,50 @@ main.container { padding-block: 2.75rem 3.5rem; }
 
 .page img { max-width: 100%; height: auto; }
 
+/* Book / product cover floated beside the prose */
+.cover {
+  float: right;
+  width: 190px;
+  margin: 0.4rem 0 1rem 1.75rem;
+  border: 1px solid var(--rule);
+  background: #fff;
+}
+
+.page h2 { clear: both; }
+.page hr { clear: both; }
+.page::after { content: ""; display: block; clear: both; }
+
+/* Home page lead: headshot + intro */
+.lead {
+  display: flex;
+  gap: 1.75rem;
+  align-items: flex-start;
+  margin-bottom: 1.5rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+.lead-photo {
+  flex: 0 0 160px;
+  width: 160px;
+  filter: grayscale(1);
+}
+
+.lead-text { font-size: 1.08rem; }
+.lead-text p:first-child { margin-top: 0; }
+.lead-text p:last-child { margin-bottom: 0; }
+
+@media (max-width: 560px) {
+  .cover {
+    float: none;
+    display: block;
+    width: 160px;
+    margin: 0 auto 1.25rem;
+  }
+  .lead { flex-direction: column; align-items: center; text-align: center; gap: 1rem; }
+  .lead-photo { flex-basis: auto; }
+}
+
 /* Contact form */
 .contact-form {
   display: grid;

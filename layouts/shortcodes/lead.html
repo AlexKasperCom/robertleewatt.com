@@ -1,0 +1,7 @@
+{{- $src := printf "/images/%s" (.Get "image") | relURL -}}
+<div class="lead">
+  <img class="lead-photo" src="{{ $src }}" alt="{{ .Get `alt` }}" loading="lazy">
+  <div class="lead-text">
+    {{ .Inner | .Page.RenderString }}
+  </div>
+</div>

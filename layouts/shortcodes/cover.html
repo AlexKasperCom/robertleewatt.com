@@ -1,0 +1,2 @@
+{{- $src := printf "/images/%s" (.Get "image") | relURL -}}
+<img class="cover" src="{{ $src }}" alt="{{ .Get `alt` }}" loading="lazy">

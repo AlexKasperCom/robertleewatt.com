@@ -28,6 +28,8 @@ hugo --gc --minify
 | `content/news-and-events.md` | News & Events (NPR interview) |
 | `content/contact.md` | Contact page (uses `layout = "contact"`) |
 | `layouts/` | Custom lightweight theme (no external theme dependency) |
+| `layouts/shortcodes/` | `cover` (floated book/product image), `lead` (home headshot + intro) |
+| `static/images/` | Photos and covers migrated from the Wix site |
 | `assets/css/main.css` | All styles |
 | `static/CNAME` | Custom domain for GitHub Pages |
 
@@ -38,8 +40,9 @@ hugo --gc --minify
 - **Contact form**: create a form at <https://formspree.io>, then put its ID in
   `hugo.toml` under `params.formspreeId`. Until then the page shows a notice with
   social links.
-- **Images**: none were carried over. Drop files in `static/images/` and
-  reference them in the Markdown, e.g. `![The Black Horn](/images/black-horn.jpg)`.
+- **Images**: carried over from Wix into `static/images/` and wired in via the
+  `cover` / `lead` shortcodes. The Wix banner was a generic stock photo and was
+  dropped. `watt-lifter.jpg` is low-res — replace if a better photo exists.
 
 ## Deployment (GitHub Pages + Actions + custom domain)
 

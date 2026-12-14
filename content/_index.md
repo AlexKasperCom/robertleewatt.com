@@ -2,7 +2,16 @@
 title = "Home"
 +++
 
+{{< lead image="headshot.jpg" alt="Robert Lee Watt" >}}
+Robert Lee Watt was the first African American French horn player hired by a
+major symphony orchestra in the United States, playing Assistant First Horn with
+the Los Angeles Philharmonic for 37 years. He is the author of *The Black Horn*
+and *Tales from the Symphony*.
+{{< /lead >}}
+
 ## Tales from the Symphony
+
+{{< cover image="tales-from-the-symphony.jpg" alt="Tales from the Symphony book cover" >}}
 
 *Tales from the Symphony* contains conversations with nineteen African American
 classical musicians currently performing — or who have previously performed — in
@@ -28,6 +37,8 @@ teachers, and orchestral professionals.
 
 ## I Play French Horn
 
+{{< cover image="i-play-french-horn.jpg" alt="I Play French Horn album cover" >}}
+
 Todd Cochran joins Bob Watt in his solo album debut, exploring traditional themes
 and works by J.S. Bach, Dave Brubeck, Todd Cochran, Maurice Ravel and more.
 
@@ -40,6 +51,8 @@ and works by J.S. Bach, Dave Brubeck, Todd Cochran, Maurice Ravel and more.
 ---
 
 ## The Black Horn
+
+{{< cover image="the-black-horn.jpg" alt="The Black Horn book cover" >}}
 
 *The Black Horn* is the story of the first African American French hornist hired
 by a major symphony in the United States. Today, few African Americans hold

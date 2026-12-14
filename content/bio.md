@@ -2,6 +2,8 @@
 title = "Bio"
 +++
 
+{{< cover image="portrait.jpg" alt="Robert Lee Watt playing the French horn" >}}
+
 Robert Lee Watt was born in Neptune, New Jersey, the fourth of seven children to
 Edward Watt Jr., who played trumpet professionally in "The New Jersey Squires of
 Rhythm."
